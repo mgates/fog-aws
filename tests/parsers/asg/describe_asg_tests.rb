@@ -16,7 +16,6 @@ DESCRIBE_GROUPS_RESULT= <<-EOF
         <DesiredCapacity>2</DesiredCapacity>
         <DefaultCooldown>300</DefaultCooldown>
         <FLORP>300</FLORP>
-        <BLORG>asdf
         <AvailabilityZones>
           <member>us-east-1a</member>
           <member>us-east-1b</member>
@@ -36,8 +35,23 @@ DESCRIBE_GROUPS_RESULT= <<-EOF
             <HealthStatus>Healthy</HealthStatus>
             <LifecycleState>InService</LifecycleState>
             <WeightedCapacity />
+            <aNewField>
+              <foo>1</foo>
+              <bar>1</bar>
+            </aNewField>
           </member>
         </Instances>
+        <anotherNewField>
+          <withManyMembers>
+            <color>blue</color>
+          </withManyMembers>
+          <withManyMembers>
+            <color>green</color>
+          </withManyMembers>
+          <withManyMembers>
+            <color>black</color>
+          </withManyMembers>
+        </anotherNewField>
         <CreatedTime>2023-05-06T17:47:15.107Z</CreatedTime>
         <SuspendedProcesses />
         <PlacementGroup />
